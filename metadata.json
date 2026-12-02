@@ -1,0 +1,6 @@
+{
+  "name": "Search Browser",
+  "description": "A minimal single-activity Android WebView mini browser for Google Search configured to behave like standard Chrome mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

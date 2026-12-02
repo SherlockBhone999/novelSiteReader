@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Search Browser</string>
+    <string name="error_page_load">Unable to load page. Check your connection and try again.</string>
+    <string name="retry">Retry</string>
+    <string name="webview_update_title">Update WebView</string>
+    <string name="webview_update_message">For best compatibility and security, please update Android System WebView and Google Chrome from the Play Store.</string>
+    <string name="webview_update_action">Open Play Store</string>
+    <string name="dismiss">Dismiss</string>
+</resources>
